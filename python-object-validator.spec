@@ -1,4 +1,5 @@
 %{!?__python3: %global __python3 /usr/bin/python3}
+%global python3_pkgversion 3.11
 
 %global project_name object-validator
 %global project_description %{expand:
@@ -11,7 +12,7 @@ validate arbitrary Python objects or to support custom validation rules.}
 
 Name:    python-%project_name
 Version: 0.2.0
-Release: 4.ROCKIT3%{?dist}
+Release: 4.ROCKIT4Test1%{?dist}
 Summary: Python object validation module
 
 Group:   Development/Libraries
